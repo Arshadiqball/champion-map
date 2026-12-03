@@ -1,0 +1,14 @@
+{
+  "roster": [
+    "Sam",
+    "Nia"
+  ],
+  "today": "2026-04-01",
+  "items": [
+    {
+      "task": "Walk the form past finance",
+      "owner": "Sam",
+      "due": "2026-04-03"
+    }
+  ]
+}
